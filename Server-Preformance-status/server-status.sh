@@ -174,6 +174,7 @@ show_top_memory() {
 }
 
 # ---------- Main ----------
+clear
 show_cpu
 show_memory
 show_disk
